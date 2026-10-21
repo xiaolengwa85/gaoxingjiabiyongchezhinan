@@ -1,0 +1,452 @@
+[
+  {
+    "id": "01-01",
+    "category": "高性价比用车指南",
+    "title": "一年开不到5000公里，有必要买车吗？",
+    "status": "初版",
+    "path": "articles/01-01-一年开不到5000公里-有必要买车吗.md",
+    "origin": "V1.1补全版，正文保留",
+    "requires_personal_data": false,
+    "section": "买车与交付"
+  },
+  {
+    "id": "01-02",
+    "category": "高性价比用车指南",
+    "title": "买车预算怎么定，才不会影响日常生活？",
+    "status": "初版",
+    "path": "articles/01-02-买车预算怎么定-才不会影响日常生活.md",
+    "origin": "V1.1补全版，正文保留",
+    "requires_personal_data": false,
+    "section": "买车与交付"
+  },
+  {
+    "id": "01-03",
+    "category": "高性价比用车指南",
+    "title": "第一次买车，新车还是二手车更合适？",
+    "status": "初版",
+    "path": "articles/01-03-第一次买车-新车还是二手车更合适.md",
+    "origin": "V1.1补全版，正文保留",
+    "requires_personal_data": false,
+    "section": "买车与交付"
+  },
+  {
+    "id": "01-04",
+    "category": "高性价比用车指南",
+    "title": "燃油车、纯电车、插混车，普通人怎么选？",
+    "status": "初版",
+    "path": "articles/01-04-燃油车-纯电车-插混车-普通人怎么选.md",
+    "origin": "V1.1补全版，正文保留",
+    "requires_personal_data": false,
+    "section": "买车与交付"
+  },
+  {
+    "id": "01-06",
+    "category": "高性价比用车指南",
+    "title": "买车时哪些配置值得花钱，哪些可以不选？",
+    "status": "初版",
+    "path": "articles/01-06-买车时哪些配置值得花钱-哪些可以不选.md",
+    "origin": "V1.1补全版，正文保留",
+    "requires_personal_data": false,
+    "section": "买车与交付"
+  },
+  {
+    "id": "06-01",
+    "category": "高性价比用车指南",
+    "title": "家庭第一辆车，应该优先考虑什么？",
+    "status": "初版",
+    "path": "articles/06-01-家庭第一辆车-应该优先考虑什么.md",
+    "origin": "V1.3新增正文",
+    "requires_personal_data": false,
+    "section": "买车与交付"
+  },
+  {
+    "id": "06-02",
+    "category": "高性价比用车指南",
+    "title": "家里已经有一辆车，还需要第二辆吗？",
+    "status": "初版",
+    "path": "articles/06-02-家里已经有一辆车-还需要第二辆吗.md",
+    "origin": "V1.3新增正文",
+    "requires_personal_data": false,
+    "section": "买车与交付"
+  },
+  {
+    "id": "07-01",
+    "category": "高性价比用车指南",
+    "title": "试驾应该试什么，怎样比较两三辆候选车？",
+    "status": "初版",
+    "path": "articles/07-01-试驾应该试什么-怎样比较两三辆候选车.md",
+    "origin": "V1.4新增场景指南",
+    "requires_personal_data": false,
+    "section": "买车与交付"
+  },
+  {
+    "id": "01-05",
+    "category": "高性价比用车指南",
+    "title": "买车除了车价，还要准备哪些钱？",
+    "status": "初版",
+    "path": "articles/01-05-买车除了车价-还要准备哪些钱.md",
+    "origin": "V1.1补全版，正文保留",
+    "requires_personal_data": false,
+    "section": "买车与交付"
+  },
+  {
+    "id": "02-04",
+    "category": "高性价比用车指南",
+    "title": "贷款买车和全款买车，怎样比较总成本？",
+    "status": "初版",
+    "path": "articles/02-04-贷款买车和全款买车-怎样比较总成本.md",
+    "origin": "V1.2 C05，统一编号与目录标题",
+    "requires_personal_data": false,
+    "section": "买车与交付"
+  },
+  {
+    "id": "07-02",
+    "category": "高性价比用车指南",
+    "title": "订车合同和优惠承诺，付款前要核对什么？",
+    "status": "初版",
+    "path": "articles/07-02-订车合同和优惠承诺-付款前要核对什么.md",
+    "origin": "V1.4新增场景指南",
+    "requires_personal_data": false,
+    "section": "买车与交付"
+  },
+  {
+    "id": "07-03",
+    "category": "高性价比用车指南",
+    "title": "提车当天检查什么，哪些资料必须拿齐？",
+    "status": "初版",
+    "path": "articles/07-03-提车当天检查什么-哪些资料必须拿齐.md",
+    "origin": "V1.4新增场景指南",
+    "requires_personal_data": false,
+    "section": "买车与交付"
+  },
+  {
+    "id": "05-05",
+    "category": "高性价比用车指南",
+    "title": "二手新能源车购买前要检查什么？",
+    "status": "初版",
+    "path": "articles/05-05-二手新能源车购买前要检查什么.md",
+    "origin": "V1.3新增正文",
+    "requires_personal_data": false,
+    "section": "买车与交付"
+  },
+  {
+    "id": "07-04",
+    "category": "高性价比用车指南",
+    "title": "刚拿到一辆车，先熟悉哪些功能和警报？",
+    "status": "初版",
+    "path": "articles/07-04-刚拿到一辆车-先熟悉哪些功能和警报.md",
+    "origin": "V1.4新增场景指南",
+    "requires_personal_data": false,
+    "section": "日常使用与补能"
+  },
+  {
+    "id": "07-05",
+    "category": "高性价比用车指南",
+    "title": "日常开车和停车，哪些习惯值得养成？",
+    "status": "初版",
+    "path": "articles/07-05-日常开车和停车-哪些习惯值得养成.md",
+    "origin": "V1.4新增场景指南",
+    "requires_personal_data": false,
+    "section": "日常使用与补能"
+  },
+  {
+    "id": "05-02",
+    "category": "高性价比用车指南",
+    "title": "没有家用充电桩，买纯电车方便吗？",
+    "status": "初版",
+    "path": "articles/05-02-没有家用充电桩-买纯电车方便吗.md",
+    "origin": "V1.3新增正文",
+    "requires_personal_data": false,
+    "section": "日常使用与补能"
+  },
+  {
+    "id": "05-04",
+    "category": "高性价比用车指南",
+    "title": "标称续航和实际续航为什么不同？",
+    "status": "初版",
+    "path": "articles/05-04-标称续航和实际续航为什么不同.md",
+    "origin": "V1.3新增正文",
+    "requires_personal_data": false,
+    "section": "日常使用与补能"
+  },
+  {
+    "id": "05-03",
+    "category": "高性价比用车指南",
+    "title": "电池衰减是什么，普通车主需要担心吗？",
+    "status": "初版",
+    "path": "articles/05-03-电池衰减是什么-普通车主需要担心吗.md",
+    "origin": "V1.3新增正文",
+    "requires_personal_data": false,
+    "section": "日常使用与补能"
+  },
+  {
+    "id": "07-06",
+    "category": "高性价比用车指南",
+    "title": "长途、雨雪和高温出行，出发前准备什么？",
+    "status": "初版",
+    "path": "articles/07-06-长途-雨雪和高温出行-出发前准备什么.md",
+    "origin": "V1.4新增场景指南",
+    "requires_personal_data": false,
+    "section": "日常使用与补能"
+  },
+  {
+    "id": "07-09",
+    "category": "高性价比用车指南",
+    "title": "检验、续保、召回和保养，怎样避免遗漏？",
+    "status": "初版",
+    "path": "articles/07-09-检验-续保-召回和保养-怎样避免遗漏.md",
+    "origin": "V1.4新增场景指南",
+    "requires_personal_data": false,
+    "section": "日常使用与补能"
+  },
+  {
+    "id": "08-01",
+    "title": "怎么找到并读懂自己这辆车的保养要求？",
+    "category": "高性价比用车指南",
+    "path": "articles/08-01-怎么找到并读懂自己这辆车的保养要求.md",
+    "status": "初版",
+    "origin": "V1.5新增或重写",
+    "requires_personal_data": false,
+    "section": "保养与服务消费"
+  },
+  {
+    "id": "08-02",
+    "title": "一次保养从预约到取车，怎样完成？",
+    "category": "高性价比用车指南",
+    "path": "articles/08-02-一次保养从预约到取车-怎样完成.md",
+    "status": "初版",
+    "origin": "V1.5新增或重写",
+    "requires_personal_data": false,
+    "section": "保养与服务消费"
+  },
+  {
+    "id": "08-03",
+    "title": "保养套餐、清洗、添加剂和延保，值不值得买？",
+    "category": "高性价比用车指南",
+    "path": "articles/08-03-保养套餐、清洗、添加剂和延保-值不值得买.md",
+    "status": "初版",
+    "origin": "V1.5新增或重写",
+    "requires_personal_data": false,
+    "section": "保养与服务消费"
+  },
+  {
+    "id": "03-01",
+    "title": "机油怎样选、什么时候换？一次看懂两个问题",
+    "category": "高性价比用车指南",
+    "path": "articles/03-01-机油怎样选、什么时候换一次看懂两个问题.md",
+    "status": "初版",
+    "origin": "V1.5新增或重写",
+    "requires_personal_data": false,
+    "section": "保养与服务消费"
+  },
+  {
+    "id": "03-03",
+    "category": "高性价比用车指南",
+    "title": "轮胎什么时候需要更换？",
+    "status": "初版",
+    "path": "articles/03-03-轮胎什么时候需要更换.md",
+    "origin": "V1.3新增正文",
+    "requires_personal_data": false,
+    "section": "保养与服务消费"
+  },
+  {
+    "id": "03-04",
+    "category": "高性价比用车指南",
+    "title": "刹车油多久换，怎么判断？",
+    "status": "初版",
+    "path": "articles/03-04-刹车油多久换-怎么判断.md",
+    "origin": "V1.3新增正文",
+    "requires_personal_data": false,
+    "section": "保养与服务消费"
+  },
+  {
+    "id": "03-05",
+    "category": "高性价比用车指南",
+    "title": "变速箱油到底需不需要换？",
+    "status": "初版",
+    "path": "articles/03-05-变速箱油到底需不需要换.md",
+    "origin": "V1.3新增正文",
+    "requires_personal_data": false,
+    "section": "保养与服务消费"
+  },
+  {
+    "id": "03-06",
+    "category": "高性价比用车指南",
+    "title": "每次保养有哪些检查值得做？",
+    "status": "初版",
+    "path": "articles/03-06-每次保养有哪些检查值得做.md",
+    "origin": "V1.3新增正文",
+    "requires_personal_data": false,
+    "section": "保养与服务消费"
+  },
+  {
+    "id": "05-01",
+    "category": "高性价比用车指南",
+    "title": "纯电车日常保养，和燃油车有什么不同？",
+    "status": "初版",
+    "path": "articles/05-01-纯电车日常保养-和燃油车有什么不同.md",
+    "origin": "V1.3新增正文",
+    "requires_personal_data": false,
+    "section": "保养与服务消费"
+  },
+  {
+    "id": "04-02",
+    "category": "高性价比用车指南",
+    "title": "4S店和独立维修店，应该怎么选？",
+    "status": "初版",
+    "path": "articles/04-02-4S店和独立维修店-应该怎么选.md",
+    "origin": "V1.3新增正文",
+    "requires_personal_data": false,
+    "section": "保养与服务消费"
+  },
+  {
+    "id": "04-04",
+    "category": "高性价比用车指南",
+    "title": "维修时换原厂件还是其他合规配件？",
+    "status": "初版",
+    "path": "articles/04-04-维修时换原厂件还是其他合规配件.md",
+    "origin": "V1.3新增正文",
+    "requires_personal_data": false,
+    "section": "保养与服务消费"
+  },
+  {
+    "id": "07-07",
+    "category": "高性价比用车指南",
+    "title": "车辆抛锚或出现严重警报，第一步怎么办？",
+    "status": "初版",
+    "path": "articles/07-07-车辆抛锚或出现严重警报-第一步怎么办.md",
+    "origin": "V1.4新增场景指南",
+    "requires_personal_data": false,
+    "section": "故障、事故与维修"
+  },
+  {
+    "id": "07-08",
+    "category": "高性价比用车指南",
+    "title": "发生交通事故后，怎样处理现场、报案和理赔？",
+    "status": "初版",
+    "path": "articles/07-08-发生交通事故后-怎样处理现场-报案和理赔.md",
+    "origin": "V1.4新增场景指南",
+    "requires_personal_data": false,
+    "section": "故障、事故与维修"
+  },
+  {
+    "id": "08-04",
+    "title": "胎压提示、打不着火、空调异味，先找哪类帮助？",
+    "category": "高性价比用车指南",
+    "path": "articles/08-04-胎压提示、打不着火、空调异味-先找哪类帮助.md",
+    "status": "初版",
+    "origin": "V1.5新增或重写",
+    "requires_personal_data": false,
+    "section": "故障、事故与维修"
+  },
+  {
+    "id": "04-03",
+    "category": "高性价比用车指南",
+    "title": "车辆出现异响，要马上修吗？",
+    "status": "初版",
+    "path": "articles/04-03-车辆出现异响-要马上修吗.md",
+    "origin": "V1.3新增正文",
+    "requires_personal_data": false,
+    "section": "故障、事故与维修"
+  },
+  {
+    "id": "04-01",
+    "category": "高性价比用车指南",
+    "title": "维修报价单怎么看，怎样避免重复收费？",
+    "status": "初版",
+    "path": "articles/04-01-维修报价单怎么看-怎样避免重复收费.md",
+    "origin": "V1.3新增正文",
+    "requires_personal_data": false,
+    "section": "故障、事故与维修"
+  },
+  {
+    "id": "08-05",
+    "title": "修完怎样验收，同一个问题又出现怎么办？",
+    "category": "高性价比用车指南",
+    "path": "articles/08-05-修完怎样验收-同一个问题又出现怎么办.md",
+    "status": "初版",
+    "origin": "V1.5新增或重写",
+    "requires_personal_data": false,
+    "section": "故障、事故与维修"
+  },
+  {
+    "id": "04-05",
+    "category": "高性价比用车指南",
+    "title": "汽车质保期内，哪些问题该找厂家？",
+    "status": "初版",
+    "path": "articles/04-05-汽车质保期内-哪些问题该找厂家.md",
+    "origin": "V1.3新增正文",
+    "requires_personal_data": false,
+    "section": "故障、事故与维修"
+  },
+  {
+    "id": "A02",
+    "category": "高性价比用车指南",
+    "title": "汽车保险怎么买，才能既省钱又有保障？",
+    "status": "初版",
+    "path": "articles/A02-汽车保险怎么买-才能既省钱又有保障.md",
+    "origin": "V1.2 C04，统一编号与目录标题",
+    "requires_personal_data": false,
+    "section": "保险与用车开支"
+  },
+  {
+    "id": "02-01",
+    "category": "高性价比用车指南",
+    "title": "一辆车一年到底要花多少钱？",
+    "status": "初版",
+    "path": "articles/02-01-一辆车一年到底要花多少钱.md",
+    "origin": "V1.2 C01，统一编号与目录标题",
+    "requires_personal_data": false,
+    "section": "保险与用车开支"
+  },
+  {
+    "id": "08-06",
+    "title": "养车钱花在哪里，先省哪一项最值得？",
+    "category": "高性价比用车指南",
+    "path": "articles/08-06-养车钱花在哪里-先省哪一项最值得.md",
+    "status": "初版",
+    "origin": "V1.5新增或重写",
+    "requires_personal_data": false,
+    "section": "保险与用车开支"
+  },
+  {
+    "id": "02-03",
+    "category": "高性价比用车指南",
+    "title": "油车和电车谁更省钱，应该怎么算？",
+    "status": "初版",
+    "path": "articles/02-03-油车和电车谁更省钱-应该怎么算.md",
+    "origin": "V1.2 C03，统一编号与目录标题",
+    "requires_personal_data": false,
+    "section": "保险与用车开支"
+  },
+  {
+    "id": "02-02",
+    "title": "车不开为什么仍花钱？读懂固定支出与折旧",
+    "category": "高性价比用车指南",
+    "path": "articles/02-02-车不开为什么仍花钱读懂固定支出与折旧.md",
+    "status": "初版",
+    "origin": "V1.5新增或重写",
+    "requires_personal_data": false,
+    "section": "保险与用车开支"
+  },
+  {
+    "id": "02-05",
+    "title": "这辆车继续开还是换？区分购前计划与现在的决定",
+    "category": "高性价比用车指南",
+    "path": "articles/02-05-这辆车继续开还是换区分购前计划与现在的决定.md",
+    "status": "初版",
+    "origin": "V1.5新增或重写",
+    "requires_personal_data": false,
+    "section": "换车与卖车"
+  },
+  {
+    "id": "07-10",
+    "category": "高性价比用车指南",
+    "title": "卖车、置换或报废，怎样完成手续和个人信息交接？",
+    "status": "初版",
+    "path": "articles/07-10-卖车-置换或报废-怎样完成手续和个人信息交接.md",
+    "origin": "V1.4新增场景指南",
+    "requires_personal_data": false,
+    "section": "换车与卖车"
+  }
+]
